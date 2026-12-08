@@ -1,3 +1,5 @@
+[فارسی](./README-fa.md) | [English](./README.md)
+
 Purpose of these codes and application is that you find out how to connect to the NetbeePOS and
 how to send and receive data. It has been developing in the simplest way. We have been avoiding
 to use third party libraries for the sake of simplicity. So you must develop your app in your way.
